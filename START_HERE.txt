@@ -1,0 +1,13 @@
+STARK OS / MK.01 — MOBILE INSTALLATION
+
+1. Extract this ZIP. To preview on a PC, open index.html in Chrome. Basic tools work; camera, microphone, clipboard, Web Crypto, and installation may require HTTPS.
+2. For a free phone installation, sign into GitHub (github.com), create a new PUBLIC repository named stark-os, and upload the contents of this folder directly into the repository root (index.html, manifest.json, sw.js, icon files). Do not upload private notes or training exports. The app code is public on this hosting tier.
+3. In the repository, go to Settings > Pages > Build and deployment > Source: Deploy from a branch. Select main and /(root), then Save. GitHub will show your HTTPS site URL after publishing. Open it on your phone.
+4. Android Chrome: menu > Install app or Add to Home screen. iPhone Safari: Share > Add to Home Screen. Launch from your icon.
+5. Settings lets you change your operator name, edition and accent. Share the published URL with friends; their local data is separate. No app store, backend account, paid API, or subscription is required.
+
+Modules: VISION camera pixel statistics and barcode detection where supported; AIR CONTROL frame-difference motion switching (not full hand tracking); FRIDAY rule-based spoken/typed commands; SENSORS motion/orientation/GPS and optional torch; LINK manually paired WebRTC file and message transfer (some networks fail without TURN); NEURAL nearest-neighbour classifier; CIPHER AES-GCM; MATTER procedural 3D mesh OBJ export; ECHO microphone FFT.
+
+Privacy: cameras/mic request consent, streams stop on module exit, speech recognition may use browser vendor's servers, LINK uses public Google STUN. No identity authentication, general AI, native OS controls, or camera-based 3D reconstruction. Offline shell after first successful online visit; network-dependent features remain network-dependent. Browser and device support vary. This prototype is not a professionally audited security product.
+
+Source: https://docs.github.com/en/pages/quickstart
